@@ -20,7 +20,7 @@ The following items are static, and are able to be placed but are for cosmetic p
 * Labels
 * Guaranteed Hint Icons
 
-## 2) Initial Setup
+## 2) JSON Setup
 Functionally, a broadcast layout is the same as a standard layout; and uses the same structure. When making a broadcast layout, it is often easier to start with a copy of the main layout and just move/remove items to preserve the naming conventions (very important).
 
 The broadcast layout **must** be named the same as the main layout, but with the `_broadcast` suffix before the file extension.
