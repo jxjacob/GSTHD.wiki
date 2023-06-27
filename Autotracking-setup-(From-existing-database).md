@@ -1,6 +1,6 @@
 Autotracking is a new feature of the DK64 edition of GSTHD that allows the status of collected items to be directly pulled from supported N64 emulators. Packaged in with the official release is compatibility with the Donkey Kong 64 Randomizer, although any game compatible with the below emulators can be setup by the user.
 
-This page is in regards to **adding autotracking compatibility to an existing layout** from an existing game. If you are looking to **add your own game to be autotracked**, the guide you are looking for is [here](https://github.com/jxjacob/GSTHD/wiki/Broadcast-View---Setup) instead.
+This page is in regards to **adding autotracking compatibility to an existing layout** from an existing game. If you are looking to **add your own game to be autotracked**, the guide you are looking for is [here](https://github.com/jxjacob/GSTHD/wiki/Autotracking-setup-(Adding-a-new-game)) instead.
 
 The following emulators are supported:
 * Project64 v3.0.1
