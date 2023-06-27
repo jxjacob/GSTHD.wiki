@@ -2,4 +2,9 @@ Autotracking is a new feature of the DK64 edition of GSTHD that allows the statu
 
 This page is in regards to **adding your own game to be autotracked** from an existing game. If you are looking to **add autotracking compatibility to an existing layout**, the guide you are looking for is [here](https://github.com/jxjacob/GSTHD/wiki/Autotracking-setup-(From-existing-database)) instead.
 
+The following emulators are supported:
+* Project64 v3.0.1
+* Bizhawk DK64 Version (other 64-bit Bizhawk versions will not work)
+* Rosalie's Mupen GUI
+
 **TO BE WRITTEN.**
