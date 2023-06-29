@@ -13,21 +13,31 @@ Within the GSTHD_DK64 release is the `Autotrackers` folder, which initially only
 | Column Name | Description |
 | --- | --- |
 | name | The name of the address. Used to attach to a layout item (if there is no group). |
-| type | The kind of layout item that the tracked address will be attached to. Currently supported items are `item`, `collectable`, and `doubleitem`. |
+| type | The kind of layout item that the tracked address will be attached to. See below table for mappings. |
 | group | The name of a collection of addresses that will be combined into a single item on the layout. Can be blank. |
 
-The `game_verification` and `game_state` rows at the top can be ignored, as they are only used for backend stuff and doesn't matter for layout creation.
+> The `game_verification` and `game_state` rows at the top can be ignored, as they are only used for backend stuff and don't matter for layout creation.
+
+
+
+The `type` column is intended to be mapped pretty straightforward-ly to json items based on their names. However, some alternate mappings exist. 
+
+| csv type | supported json items |
+| --- | --- |
+| item | `Items`: 1-to-1 mapping <br /> `Medallions`: Will map 1-to-1 with the image; text is unaffected <br /> `Songs`: Will map 1-to-1 with the main image; sub-image is unaffected |
+| collectable | `CollectedItems`: 1-to-1 mapping <br /> `Item`: will try to keep the mapping so long as the Item has enough images <br /> |
+| doubleitem | `DoubleItems`: 1-to-1 mapping |
 
 ## 2) JSON Setup
 Keeping the csv from step 1 open as a reference, make the following changes to your main layout:
 * Add a `"AutotrackingGame": "DK64.csv,` to the `AppSize` sections of the json (usually at the top of the layout).
 * For each item you wish to be automatically tracked, add a `"AutoName": "xyz",` to that item's section, where `xyz` is the name present in the csv (see exception below)
   * **Exception**: if the csv entry has a `group`, use that for `xyz` **instead** of the name. 
-  * Make sure the csv's type lines up properly with the json's. ie: if the csv lists the type as an 'item', make sure you are associating it with an `Items` in the json. The same applies to `collectable` with `CollectedItems`, and `doubleitem` with `DoubleItems`.
+  * Make sure the csv's type lines up properly with the json's. Check the table above for the supported mappings.
 > For example: if you are tracking the Total Golden Bananas, you would want to add `"AutoName": "total_gbs",` to an item in the `CollectedItems` section. If you were to `"AutoName": "dk_japes_gbs",` instead, the tracker item would never update, as that line in the csv *does* have a `group`.
 
 This can be a very lengthy and monotonous process. I'm sorry. But if you've already made a new layout to add autotraking to, you're probably already used to the json-tinkering hell. Again, I'm sorry.
 
 ## 3) Testing & Playing the video game
 Reload the layout in GST (Ctrl+R) and connect to your emulator of choice. Once in-game (not the main menu or title screen) your items should automatically be populated from your inventory.
-> If using Excel to view the csv, be aware that you will likely get a "File is in use by another program error" upon enabling autotracking. This is a fault of Excel hogging the file and is not something I can fix myself. Opening the csv in other programs will get around (such as a text editor, at the cost of visibility) will prevent this from occurring.
+> If using Excel to view the csv, be aware that you will likely get a "File is in use by another program" error upon enabling autotracking. This is because of Excel hogging the file and is not something I can fix myself. Opening the csv in other programs will get around (such as a text editor, at the cost of visibility) will prevent this from occurring.
