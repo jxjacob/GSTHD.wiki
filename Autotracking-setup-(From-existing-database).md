@@ -2,7 +2,14 @@ Autotracking is a new feature of the DK64 edition of GSTHD that allows the statu
 
 This page is in regards to **adding autotracking compatibility to an existing layout** from an existing game. If you are looking to **add your own game to be autotracked**, the guide you are looking for is [here](https://github.com/jxjacob/GSTHD/wiki/Autotracking-setup-(Adding-a-new-game)) instead.
 
-If you are just looking for how to **connect the autotracker to your emulator**, simply select your emulator from the dropdown, load your ROM into said emulator and click "Connect". It should Just Work™️.
+
+***
+
+If you are just looking for how to **connect the autotracker to your emulator**, simply select your emulator from the dropdown, load your ROM into said emulator and click "Connect". It (usually) Just Works™.
+
+
+***
+
 
 The following emulators are supported:
 * Project64 v3.0.1
