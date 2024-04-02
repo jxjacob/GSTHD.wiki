@@ -69,7 +69,7 @@ Each "set" of `Item`s that represent the path goals must contain the following
   * `<PANELCODE>` is the unique code for the specific `PanelWoth` it should be associated with
   * `<KEYCODE>` is the keycode for the path item ("D" is Diddy, 1-8 are for keys 1-8, etc), **IN CAPITAL LETTERS**
 
->NOTE: If you change the keycodes in the 'places' file, you will need to change the <KEYCODE> for the respective `Item` as well
+>NOTE: If you change the keycodes in the 'places' file, you will need to change the \<KEYCODE\> for the respective `Item` as well
 
 For example, with a Panel with `"OuterPathID": "MP1"` you would want to set up:
 * `"OuterPathID": "MP1_D"` would be a code for the Diddy phase icon
