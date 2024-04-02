@@ -1,10 +1,19 @@
 GSTHD DK64 Edition v0.5.2 adds the option for a path hint's goal to be autofilled based on the text provided. If you were to input the text `258dt ash` into a path hint textbox, the hint will be created as "AZTEC SHOPS" with the path goals of Key 2/5/8 & Diddy/Tiny phase automatically filled; saving you from dragging 5 images to the path hint. This fill is done *in addition* to the normal hint text autocomplete feature, and should not affect normal text input. This also does not affect any hint panels that don't have path goals (WoTH, Barren, etc).
 
-These keycodes can be found/changed in the 'places' file (by default, this is 'dk64_places.json').
+These keycodes can be changed in the 'places' file to suit your preferences. The default codes (in 'dk64_places.json') is listed below:
+
+| Keycode  | Associated Goal |
+| ------------- | ------------- |
+| `K`  | DK Phase |
+| `D`  | Diddy Phase |
+| `L`  | Lanky Phase |
+| `T`  | Tiny Phase |
+| `C`  | Chunky Phase |
+| `1`-`8`  | Keys 1-8 |
 
 This feature is **experimental** and not finalized: it may change over time with user feedback. If you have any suggestions/complaints about this feature, go hunt down JXJacob and tell him about it.
 
-### Usage
+# Usage
 
 * Typing a string of 'keycodes', followed by a space, and then whatever your normal hint text would be. 
   * ex: `12d 5dt` is added as "5DT" with path goals of **Key 1/2 & Diddy**
@@ -18,11 +27,11 @@ Scouring Hint panels also benefit from this feature. If you type "3 ash" into a 
 
 By default, this setting is **disabled** to avoid confusing first-time users.
 
-### Ignore Invalid Autofill Keycodes
+### The "Ignore Invalid Autofill Keycodes" Setting
 
 By default, if the keycode string contains characters that are invalid (ie: not in the 'places' file), the autofill is aborted and the text is presented as-in. This is done so that text that isn't _supposed_ to be keycodes isn't misinterpreted. By enabling this setting, it will ignore any invalid keycodes **as long as there is at least one valid keycode** in the string.
 
-Ex:
+For example, with this setting **enabled**
 * `12dx 5dt` is added as "5DT" with the path goals of **Key 1/2 & Diddy**; "x" is an invalid code and is ignored, due to 1/2/d being valid
 * `x 5dt` is added as "X 5DT" with no path goals; "x" is an invalid code, but with no valid codes the text is added as-is
 
@@ -59,7 +68,16 @@ Each "set" of `Item`s that represent the path goals must contain the following
 * `"OuterPathID": "<PANELCODE>_<KEYCODE>"`, where:
   * `<PANELCODE>` is the unique code for the specific `PanelWoth` it should be associated with
   * `<KEYCODE>` is the keycode for the path item ("D" is Diddy, 1-8 are for keys 1-8, etc), **IN CAPITAL LETTERS**
-* ex: `"OuterPathID": "MP1_D"` would be a code for the Diddy phase icon for a Panel with the ID "MP1"
+
+>NOTE: If you change the keycodes in the 'places' file, you will need to change the <KEYCODE> for the respective `Item` as well
+
+For example, with a Panel with `"OuterPathID": "MP1"` you would want to set up:
+* `"OuterPathID": "MP1_D"` would be a code for the Diddy phase icon
+* `"OuterPathID": "MP1_T"` would be a code for the Tiny phase icon
+* `"OuterPathID": "MP1_4"` would be a code for the Key 4 icon
+* etc
+
+
 
 ### OuterPathID on Item Grids
 
