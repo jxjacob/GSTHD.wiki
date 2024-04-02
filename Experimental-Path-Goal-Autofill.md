@@ -56,7 +56,7 @@ With panels with more than one path goals, the goal images will be spread across
 
 >AKA: the "2dos layout" method
 
-This method relies on a 1-to-many mapping of one `PanelWoth` **per** set of path `Item`s.
+This method relies on a 1-to-1 mapping of one `PanelWoth` **per** set of path `Item`s.
 * ie: for each Path Panel, there is a set of associated Items representing the path goals elsewhere on the layout
 
 Each `PanelWoth` must contain the following:
