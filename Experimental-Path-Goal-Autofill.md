@@ -34,6 +34,7 @@ By default, if the keycode string contains characters that are invalid (ie: not 
 For example, with this setting **enabled**
 * `12dx 5dt` is added as "5DT" with the path goals of **Key 1/2 & Diddy**; "x" is an invalid code and is ignored, due to 1/2/d being valid
 * `x 5dt` is added as "X 5DT" with no path goals; "x" is an invalid code, but with no valid codes the text is added as-is
+* `aztec shops` is added as "SHOPS" with the path goal of **Tiny**; "t" in "aztec" is a valid keycode and therefore every other incorrect letter is ignored
 
 # Adding to new layouts
 
