@@ -8,9 +8,10 @@ List of all types that are mentioned in this document
 | Name  | Description |
 | ------------- | ------------- | 
 | bool | either `true` or `false` |
-| color | A string of ***three*** numbers between 0 and 255 representing the RGB values of a colour. Formatted as `"R, G, B"`|
+| color | A string of ***three*** `int`s between 0 and 255 representing the RGB values of a colour. Formatted as `"R, G, B"`|
 | int | A whole number between -2,147,483,648 and 2,147,483,647 (inclusive) |
 | MedallionLabel | See: [here](#medallionlabel) |
+| Size | A string of ***two*** `int`s (usually) representing the width and height of the object. Formatted as `"W, H"` |
 | string | Text |
 | string[] | A list of strings. Formatted as `["string1", "string2", "etc"]` |
 
@@ -38,32 +39,35 @@ Denotes the settings for the layout
 | BroadcastFile | string | `null` | The filepath of the broadcast view layout used (relative to this file) |
 | AutotrackingGame | string | `null` | The name of the csv file that contains the autotracking data (in the Autotrackers folder) |
 
-# Labels
-TODO
-# TextBoxes
-TODO
-# TextBoxGrids
-TODO
-# Items
-TODO
-# ItemGrids
-TODO
-# Songs
-TODO
-# DoubleItems
-TODO
 # CollectedItems
 TODO
-# Medallions
-TODO
-## MedallionLabel
-# GuaranteedHints
+# DoubleItems
 TODO
 # GossipStones
 TODO
 # GossipStoneGrids
+All the same properties as [GossipStones](#GossipStones), with the addition of:
+| Name  | Type | Default | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Columns | int  |   | The number of columns in the grid |
+| Rows | int | | The number of rows in the grid |
+| Spacing | Size | | Two numbers representing the spacing between `Columns` and `Rows` of objects, respectively |
+# GuaranteedHints
 TODO
-# PanelWoth
+# Items
+TODO
+# ItemGrids
+All the same properties as [Items](#Items), with the addition of:
+| Name  | Type | Default | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Columns | int  |   | The number of columns in the grid |
+| Rows | int | | The number of rows in the grid |
+| Spacing | Size | | Two numbers representing the spacing between `Columns` and `Rows` of objects, respectively |
+# Labels
+TODO
+# Medallions
+TODO
+## MedallionLabel
 TODO
 # PanelBarren
 TODO
@@ -71,3 +75,16 @@ TODO
 TODO
 # PanelSpoiler
 TODO
+# PanelWoth
+TODO
+# Songs
+TODO
+# TextBoxes
+TODO
+# TextBoxGrids
+All the same properties as [Textboxes](#Textboxes), with the addition of:
+| Name  | Type | Default | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| Columns | int  |   | The number of columns in the grid |
+| Rows | int | | The number of rows in the grid |
+| Spacing | Size | | Two numbers representing the spacing between `Columns` and `Rows` of objects, respectively |
