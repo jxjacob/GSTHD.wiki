@@ -39,17 +39,34 @@ Denotes the settings for the layout
 | AutotrackingGame | string | `null` | The name of the csv file that contains the autotracking data (in the Autotrackers folder) |
 
 # Labels
+TODO
 # TextBoxes
+TODO
 # TextBoxGrids
+TODO
 # Items
+TODO
 # ItemGrids
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
-# 
+TODO
+# Songs
+TODO
+# DoubleItems
+TODO
+# CollectedItems
+TODO
+# Medallions
+TODO
+# GuaranteedHints
+TODO
+# GossipStones
+TODO
+# GossipStoneGrids
+TODO
+# PanelWoth
+TODO
+# PanelBarren
+TODO
+# PanelQuantity
+TODO
+# PanelSpoiler
+TODO
