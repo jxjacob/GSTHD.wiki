@@ -10,7 +10,7 @@ List of all types that are mentioned in this document
 | bool | either `true` or `false` |
 | color | A string of ***three*** numbers between 0 and 255 representing the RGB values of a colour. Formatted as `"R, G, B"`|
 | int | A whole number between -2,147,483,648 and 2,147,483,647 (inclusive) |
-| MedallionLabel | See: (TODO: link to MedallionLabel section of this page) |
+| MedallionLabel | See: [here](#medallionlabel) |
 | string | Text |
 | string[] | A list of strings. Formatted as `["string1", "string2", "etc"]` |
 
@@ -56,6 +56,7 @@ TODO
 TODO
 # Medallions
 TODO
+## MedallionLabel
 # GuaranteedHints
 TODO
 # GossipStones
