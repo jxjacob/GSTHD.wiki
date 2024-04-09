@@ -22,7 +22,7 @@ See: [this page](http://www.flounder.com/csharp_color_table.htm) for the list of
 
 Denotes the settings for the layout
 
-| Name  | Type | Default Value | Description |
+| Name  | Type | Default | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | Width  | int  |   | Width of the layout window |
 | Height  | int  |   | Height of the layout window |
