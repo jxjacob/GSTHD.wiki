@@ -9,7 +9,16 @@ These keycodes can be changed in the 'places' file to suit your preferences. The
 | `L`  | Lanky Phase |
 | `T`  | Tiny Phase |
 | `C`  | Chunky Phase |
+| `F`  | Freeing Kongs |
 | `1`-`8`  | Keys 1-8 |
+| `A`  | Army Dillo 1 |
+| `O`  | Dogadon 1 |
+| `M`  | Mad Jack |
+| `P`  | Pufftoss |
+| `G`  | Dogadon 2 |
+| `R`  | Army Dillo 2 |
+| `B`  | King Kutout |
+
 
 This feature is **experimental** and not finalized: it may change over time with user feedback. If you have any suggestions/complaints about this feature, go hunt down JXJacob and tell him about it.
 
