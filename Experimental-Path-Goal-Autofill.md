@@ -1,6 +1,6 @@
 GSTHD DK64 Edition v0.5.2 adds the option for a path hint's goal to be autofilled based on the text provided. If you were to input the text `258dt ash` into a path hint textbox, the hint will be created as "AZTEC SHOPS" with the path goals of Key 2/5/8 & Diddy/Tiny phase automatically filled; saving you from dragging 5 images to the path hint. This fill is done *in addition* to the normal hint text autocomplete feature, and should not affect normal text input. This also does not affect any hint panels that don't have path goals (WoTH, Barren, etc).
 
-These keycodes can be changed in the 'places' file to suit your preferences. The default codes (in 'dk64_places.json') is listed below:
+These keycodes can be changed in the 'places' file to suit your preferences. The default codes (in `dk64_places.json`) are listed below:
 
 | Keycode  | Associated Goal |
 | ------------- | ------------- |
