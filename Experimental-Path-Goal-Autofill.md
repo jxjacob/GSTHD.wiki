@@ -18,6 +18,7 @@ These keycodes can be changed in the 'places' file to suit your preferences. The
 | `G`  | Dogadon 2 |
 | `R`  | Army Dillo 2 |
 | `B`  | King Kutout |
+| `U`  | Krusha "Phase" |
 
 
 This feature is **experimental** and not finalized: it may change over time with user feedback. If you have any suggestions/complaints about this feature, go hunt down JXJacob and tell him about it.
