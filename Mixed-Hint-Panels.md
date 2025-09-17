@@ -11,7 +11,7 @@ The keycodes (NOT case-sensitive) to use a Mixed Panel are defined by the layout
 | `W`  | "Way of the Hoard" hint |
 | `P`  | "Path To..." hint |
 | `S`  | "Scouring..." hint |
-| `O`  | "Other Known Locations" notes |
+| `K`  | "Other Known Locations" notes |
 | `B`  | "Barren" hints |
 
 # Usage
